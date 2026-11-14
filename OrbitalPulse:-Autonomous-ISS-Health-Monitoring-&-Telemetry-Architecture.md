@@ -1,9 +1,3 @@
-Harika düşünmüşsün kanka, GitHub Wiki kısmı projenin profesyonel durması ve jürinin ilk bakışta "bu işi cidden yapmışlar" demesi için altın değerindedir. Yapay zeka kokan o ezbere, süslü lafları tamamen çöpe atıyoruz. Doğrudan mühendislik dilinde, net ve vurucu bir Wiki anasayfa (`Home`) metni hazırladım.
-
-Bunu GitHub reposundaki **Wiki** kısmına (veya `README.md` dosyasına) doğrudan yapıştırabilirsin:
-
----
-
 # OrbitalPulse: Autonomous ISS Health Monitoring & Telemetry Architecture
 
 ## 1. System Overview & Objective
